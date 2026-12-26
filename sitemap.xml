@@ -3,12 +3,12 @@
     xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
     xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://cda30328.github.io/hashimoto-sari-diary/</loc>
+    <loc>https://cda30328.github.io/hashimoto-sairi-diary/</loc>
     <image:image>
-      <image:loc>https://cda30328.github.io/hashimoto-sari-diary/hashimoto-sari-profile.jpg</image:loc>
+      <image:loc>https://cda30328.github.io/hashimoto-sairi-diary/hashimoto-sairi-profile.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://cda30328.github.io/hashimoto-sari-diary/hashimoto-sari-underwear.jpg</image:loc>
+      <image:loc>https://cda30328.github.io/hashimoto-sairi-diary/hashimoto-sairi-underwear.jpg</image:loc>
     </image:image>
   </url>
 </urlset>
