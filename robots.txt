@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cda30328.github.io/hashimoto-sari-diary/sitemap.xml
+Sitemap: https://cda30328.github.io/hashimoto-sairi-diary/sitemap.xml
